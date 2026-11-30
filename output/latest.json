@@ -1,22 +1,22 @@
 {
   "run_metadata": {
-    "run_started_utc": "2026-11-23T15:10:06Z",
-    "run_finished_utc": "2026-11-23T15:11:18Z",
+    "run_started_utc": "2026-11-30T15:58:37Z",
+    "run_finished_utc": "2026-11-30T15:59:52Z",
     "scraper_version": "0.1.0",
     "budget_inc_vat": {
       "preferred": 25000,
       "ceiling": 32000
     },
     "coverage_note": "AA browse pages show a sample only; the full AA search is disallowed by robots.txt. Not exhaustive.",
-    "cards_seen": 125,
-    "stage1_candidates": 22,
+    "cards_seen": 124,
+    "stage1_candidates": 23,
     "detail_rejected": [
       {
-        "listing_id": "aa:92-241461",
+        "listing_id": "aa:14-3585982",
         "reason": "diesel"
       },
       {
-        "listing_id": "aa:14-3585982",
+        "listing_id": "aa:73-1144931",
         "reason": "diesel"
       },
       {
@@ -24,23 +24,23 @@
         "reason": "diesel"
       },
       {
-        "listing_id": "aa:120-81871",
-        "reason": "diesel"
-      },
-      {
         "listing_id": "aa:120-82676",
         "reason": "diesel"
       },
       {
-        "listing_id": "aa:6-3546658",
+        "listing_id": "aa:6-3552669",
         "reason": "diesel"
       },
       {
-        "listing_id": "aa:6-3546335",
+        "listing_id": "aa:149-26591",
         "reason": "diesel"
       },
       {
-        "listing_id": "aa:6-3544994",
+        "listing_id": "aa:94-308981",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:154-114024",
         "reason": "diesel"
       },
       {
@@ -64,11 +64,19 @@
         "reason": "diesel"
       },
       {
+        "listing_id": "aa:6-3552135",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:59-1874577",
+        "reason": "diesel"
+      },
+      {
         "listing_id": "aa:6-3542560",
         "reason": "diesel"
       },
       {
-        "listing_id": "aa:120-85344",
+        "listing_id": "aa:73-1149416",
         "reason": "diesel"
       },
       {
@@ -93,15 +101,15 @@
         "source": "aa_browse",
         "url": "https://www.theaa.com/used-vans/electric",
         "status": "ok",
-        "cards": 13,
+        "cards": 12,
         "stage1_passed": 1
       },
       {
         "source": "aa_browse",
         "url": "https://www.theaa.com/used-vans/bodystyle/high-roof-vans",
         "status": "ok",
-        "cards": 14,
-        "stage1_passed": 2
+        "cards": 15,
+        "stage1_passed": 1
       },
       {
         "source": "aa_browse",
@@ -121,7 +129,7 @@
         "source": "aa_browse",
         "url": "https://www.theaa.com/used-vans/citroen/relay",
         "status": "ok",
-        "cards": 18,
+        "cards": 17,
         "stage1_passed": 0
       },
       {
@@ -129,21 +137,21 @@
         "url": "https://www.theaa.com/used-vans/vauxhall/movano",
         "status": "ok",
         "cards": 15,
-        "stage1_passed": 9
+        "stage1_passed": 10
       },
       {
         "source": "aa_browse",
         "url": "https://www.theaa.com/used-vans/fiat/ducato",
         "status": "ok",
         "cards": 9,
-        "stage1_passed": 2
+        "stage1_passed": 3
       },
       {
         "source": "aa_browse",
         "url": "https://www.theaa.com/used-vans/ford/transit",
         "status": "ok",
         "cards": 15,
-        "stage1_passed": 0
+        "stage1_passed": 1
       },
       {
         "source": "aa_browse",
@@ -190,65 +198,35 @@
       "flags": [
         "stretch price (£28,794 inc VAT)"
       ],
-      "scraped_at_utc": "2026-11-23T15:11:00Z"
+      "scraped_at_utc": "2026-11-30T15:59:31Z"
     },
     {
-      "listing_id": "aa:6-3524875",
+      "listing_id": "aa:73-1149050",
       "source": "aa",
-      "url": "https://www.theaa.com/used-vans/cardetails/6-3524875",
-      "title": "Ford E-Transit 350 68kWh Leader Panel Van 5dr Electric Auto RWD L2 H2 (184 ps)",
+      "url": "https://www.theaa.com/used-vans/cardetails/73-1149050",
+      "title": "Mercedes Sprinter PROGRESSIVE L2H2",
       "starred": false,
       "sold": false,
-      "platform": "ford:transit",
+      "platform": "mercedes:sprinter",
       "tier": "tier2",
       "fuel": "electric",
       "roof": 2,
       "wheelbase": 2,
-      "battery_kwh": 68.0,
-      "year": 2023,
-      "mileage": 19720,
-      "price_listed": 16995,
+      "battery_kwh": 55.0,
+      "year": 2020,
+      "mileage": 53941,
+      "price_listed": 6495,
       "price_plus_vat": true,
-      "price_inc_vat": 20394,
+      "price_inc_vat": 7794,
       "price_band": "preferred",
-      "dealer": "V12 Sports and Classics",
-      "registration": "HK73NPC",
+      "dealer": "T-Vans",
+      "registration": "KP70HKJ",
       "rejected_reason": null,
       "score": 42,
       "flags": [
-        "small battery (68kWh) - roughly 100 real miles, expect a charging stop on longer trips"
+        "small battery (55kWh) - roughly 100 real miles, expect a charging stop on longer trips"
       ],
-      "scraped_at_utc": "2026-11-23T15:10:29Z"
-    },
-    {
-      "listing_id": "aa:6-3540900",
-      "source": "aa",
-      "url": "https://www.theaa.com/used-vans/cardetails/6-3540900",
-      "title": "Fiat Ducato 35 47kWh eTecnico Auto L H2 N/A 5dr (11kW Charger)",
-      "starred": false,
-      "sold": false,
-      "platform": "stellantis:ducato",
-      "tier": "tier1",
-      "fuel": "electric",
-      "roof": 2,
-      "wheelbase": null,
-      "battery_kwh": 47.0,
-      "year": 2021,
-      "mileage": 9474,
-      "price_listed": 29995,
-      "price_plus_vat": true,
-      "price_inc_vat": 35994,
-      "price_band": "over_ceiling",
-      "dealer": "Thames Group Fiat Professional Slough",
-      "registration": "RA21KRJ",
-      "rejected_reason": null,
-      "score": 42,
-      "flags": [
-        "small battery (47kWh) - roughly 100 real miles, expect a charging stop on longer trips",
-        "over ceiling (£35,994 inc VAT)",
-        "very low mileage for age (9,474 mi in ~5 yrs) - check MOT history"
-      ],
-      "scraped_at_utc": "2026-11-23T15:11:05Z"
+      "scraped_at_utc": "2026-11-30T15:59:00Z"
     }
   ]
 }
