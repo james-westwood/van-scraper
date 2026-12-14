@@ -1,0 +1,155 @@
+{
+  "run_metadata": {
+    "run_started_utc": "2026-12-14T21:24:53Z",
+    "run_finished_utc": "2026-12-14T21:25:52Z",
+    "scraper_version": "0.1.0",
+    "budget_inc_vat": {
+      "preferred": 25000,
+      "ceiling": 32000
+    },
+    "coverage_note": "AA browse pages show a sample only; the full AA search is disallowed by robots.txt. Not exhaustive.",
+    "cards_seen": 119,
+    "stage1_candidates": 16,
+    "detail_rejected": [
+      {
+        "listing_id": "aa:14-3585982",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:73-1149650",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:73-1144931",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:120-82815",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:120-82676",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:59-1884054",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:73-932348",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:6-3440864",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:14-3575591",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:73-1027529",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:6-3564274",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:6-3552135",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:73-1152571",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:4-1662600",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:14-3593450",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:14-3563805",
+        "reason": "diesel"
+      }
+    ],
+    "sources": [
+      {
+        "source": "aa_browse",
+        "url": "https://www.theaa.com/used-vans/electric",
+        "status": "ok",
+        "cards": 12,
+        "stage1_passed": 0
+      },
+      {
+        "source": "aa_browse",
+        "url": "https://www.theaa.com/used-vans/bodystyle/high-roof-vans",
+        "status": "ok",
+        "cards": 13,
+        "stage1_passed": 1
+      },
+      {
+        "source": "aa_browse",
+        "url": "https://www.theaa.com/used-vans/large-vans",
+        "status": "ok",
+        "cards": 8,
+        "stage1_passed": 4
+      },
+      {
+        "source": "aa_browse",
+        "url": "https://www.theaa.com/used-vans/peugeot/boxer",
+        "status": "ok",
+        "cards": 16,
+        "stage1_passed": 0
+      },
+      {
+        "source": "aa_browse",
+        "url": "https://www.theaa.com/used-vans/citroen/relay",
+        "status": "ok",
+        "cards": 17,
+        "stage1_passed": 0
+      },
+      {
+        "source": "aa_browse",
+        "url": "https://www.theaa.com/used-vans/vauxhall/movano",
+        "status": "ok",
+        "cards": 13,
+        "stage1_passed": 5
+      },
+      {
+        "source": "aa_browse",
+        "url": "https://www.theaa.com/used-vans/fiat/ducato",
+        "status": "ok",
+        "cards": 8,
+        "stage1_passed": 2
+      },
+      {
+        "source": "aa_browse",
+        "url": "https://www.theaa.com/used-vans/ford/transit",
+        "status": "ok",
+        "cards": 16,
+        "stage1_passed": 0
+      },
+      {
+        "source": "aa_browse",
+        "url": "https://www.theaa.com/used-vans/mercedes/sprinter",
+        "status": "ok",
+        "cards": 16,
+        "stage1_passed": 4
+      }
+    ]
+  },
+  "starred": [
+    {
+      "listing_id": "aa:168-152844",
+      "url": "https://www.theaa.com/used-vans/cardetails/168-152844",
+      "starred_on": "2026-09-27",
+      "note": "Ford E-Transit 390 L3 H2 68kWh, 2022, ~4.1k miles, £19,350+VAT, Lookers Colchester. Cheapest large high-roof EV seen so far. Transit is narrow: crosswise bed unlikely. Check MOT history for mileage.",
+      "status": "check failed: HTTPStatusError: Client error '410 Gone' for url 'https://www.theaa.com/used-vans/cardetails/168-152844'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/410"
+    }
+  ],
+  "vans": []
+}
