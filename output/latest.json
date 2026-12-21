@@ -1,20 +1,16 @@
 {
   "run_metadata": {
-    "run_started_utc": "2026-12-14T21:24:53Z",
-    "run_finished_utc": "2026-12-14T21:25:52Z",
+    "run_started_utc": "2026-12-21T12:12:09Z",
+    "run_finished_utc": "2026-12-21T12:13:12Z",
     "scraper_version": "0.1.0",
     "budget_inc_vat": {
       "preferred": 25000,
       "ceiling": 32000
     },
     "coverage_note": "AA browse pages show a sample only; the full AA search is disallowed by robots.txt. Not exhaustive.",
-    "cards_seen": 119,
-    "stage1_candidates": 16,
+    "cards_seen": 126,
+    "stage1_candidates": 17,
     "detail_rejected": [
-      {
-        "listing_id": "aa:14-3585982",
-        "reason": "diesel"
-      },
       {
         "listing_id": "aa:73-1149650",
         "reason": "diesel"
@@ -32,7 +28,11 @@
         "reason": "diesel"
       },
       {
-        "listing_id": "aa:59-1884054",
+        "listing_id": "aa:73-1154058",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:6-3570241",
         "reason": "diesel"
       },
       {
@@ -52,6 +52,10 @@
         "reason": "diesel"
       },
       {
+        "listing_id": "aa:73-1152787",
+        "reason": "diesel"
+      },
+      {
         "listing_id": "aa:6-3564274",
         "reason": "diesel"
       },
@@ -60,19 +64,15 @@
         "reason": "diesel"
       },
       {
-        "listing_id": "aa:73-1152571",
-        "reason": "diesel"
-      },
-      {
-        "listing_id": "aa:4-1662600",
-        "reason": "diesel"
-      },
-      {
         "listing_id": "aa:14-3593450",
         "reason": "diesel"
       },
       {
         "listing_id": "aa:14-3563805",
+        "reason": "diesel"
+      },
+      {
+        "listing_id": "aa:14-3563804",
         "reason": "diesel"
       }
     ],
@@ -102,29 +102,29 @@
         "source": "aa_browse",
         "url": "https://www.theaa.com/used-vans/peugeot/boxer",
         "status": "ok",
-        "cards": 16,
+        "cards": 18,
         "stage1_passed": 0
       },
       {
         "source": "aa_browse",
         "url": "https://www.theaa.com/used-vans/citroen/relay",
         "status": "ok",
-        "cards": 17,
+        "cards": 18,
         "stage1_passed": 0
       },
       {
         "source": "aa_browse",
         "url": "https://www.theaa.com/used-vans/vauxhall/movano",
         "status": "ok",
-        "cards": 13,
-        "stage1_passed": 5
+        "cards": 15,
+        "stage1_passed": 6
       },
       {
         "source": "aa_browse",
         "url": "https://www.theaa.com/used-vans/fiat/ducato",
         "status": "ok",
         "cards": 8,
-        "stage1_passed": 2
+        "stage1_passed": 3
       },
       {
         "source": "aa_browse",
@@ -137,8 +137,8 @@
         "source": "aa_browse",
         "url": "https://www.theaa.com/used-vans/mercedes/sprinter",
         "status": "ok",
-        "cards": 16,
-        "stage1_passed": 4
+        "cards": 18,
+        "stage1_passed": 3
       }
     ]
   },
@@ -151,5 +151,34 @@
       "status": "check failed: HTTPStatusError: Client error '410 Gone' for url 'https://www.theaa.com/used-vans/cardetails/168-152844'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/410"
     }
   ],
-  "vans": []
+  "vans": [
+    {
+      "listing_id": "aa:50-74694",
+      "source": "aa",
+      "url": "https://www.theaa.com/used-vans/cardetails/50-74694",
+      "title": "MAXUS DELIVER 9  150kW High Roof Van 88.5kWh Auto",
+      "starred": false,
+      "sold": false,
+      "platform": "maxus:edeliver9",
+      "tier": "tier2",
+      "fuel": "electric",
+      "roof": 2,
+      "wheelbase": null,
+      "battery_kwh": 88.5,
+      "year": 2021,
+      "mileage": 55827,
+      "price_listed": 38890,
+      "price_plus_vat": true,
+      "price_inc_vat": 46668,
+      "price_band": "over_ceiling",
+      "dealer": "Sandicliffe Ford Loughborough",
+      "registration": "FE23UCN",
+      "rejected_reason": null,
+      "score": 37,
+      "flags": [
+        "over ceiling (£46,668 inc VAT)"
+      ],
+      "scraped_at_utc": "2026-12-21T12:12:32Z"
+    }
+  ]
 }
